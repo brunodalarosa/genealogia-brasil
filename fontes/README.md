@@ -5,6 +5,7 @@
 - [estados.md](estados.md): arquivo público de cada estado, com o que já foi conferido.
 - [bahia.md](bahia.md): o guia mais completo, porque foi onde este método nasceu. Serve de exemplo para os outros.
 - [ceara.md](ceara.md): guia curto, montado pelo Claude. Mostra que dá para começar com pouco.
+- [para.md](para.md): guia curto, começado por uma indicação de fora. Uma issue já basta para um estado entrar.
 - [MODELO-ESTADO.md](MODELO-ESTADO.md): copie para escrever o guia do seu estado.
 
 **O seu estado não tem guia?** Peça ao Claude: "que arquivos existem no meu estado?". Ele procura, testa e pergunta se pode mandar para cá. É a contribuição que mais ajuda.

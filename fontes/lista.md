@@ -200,7 +200,8 @@ Existem, servem e não estão na internet. Não vimos nenhum destes.
 - Livros e processos de ordenação da Cúria de Salvador, no [Laboratório Eugênio Veiga](https://www.ucsal.br/lev/), da UCSal.
 - Acervo da comarca de Maragogipe, 1804 a 1980, no Nudoc da UFRB, em Cachoeira.
 - Biblioteca Pública dos Barris e [Instituto Geográfico e Histórico da Bahia](https://www.ighb.org.br/biblioteca): jornais do século 20.
-- Arquivo Público do Pará, em Belém.
+- Livros de igreja da [Arquidiocese de Belém](https://arquidiocesedebelem.com.br/arquivo-e-doc/), que procura o registro para você por formulário. Veja o [guia do Pará](para.md).
+- Arquivo Público do Pará, em Belém. Também está no guia.
 - Osvaldo Sá, *Histórias menores*, três volumes, 2003, sobre Maragogipe.
 - Maria Helena Flexor, *Oficiais mecânicos na cidade do Salvador*.
 - Almanaque da Bahia de 1812, edição fac-símile de 1973.
